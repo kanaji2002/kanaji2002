@@ -64,7 +64,6 @@ Currently, I’m analyzing **software dependencies** and studying how to improve
 ## 📊 GitHub Stats
 <div align="center">
 
-![GitHub Stats](https://github-readme-stat-ivory-five.vercel.app/api?username=kanaji2002&show_icons=true&theme=solarized-light&count_private=true&card_width=650)
 ![GitHub Stats](https://github-readme-stat-ivory-five.vercel.app/api?username=kanaji2002&show_icons=true&theme=solarized-light&count_private=true&card_width=650&cache_seconds=21600)
 
 </div>
